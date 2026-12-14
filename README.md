@@ -1,3 +1,5 @@
+[![Rank](https://make.fun/badge/boost-x-daily-20261213-2000/rongjiexie264-debug/boost-x-daily-20261213/rank.svg)](https://make.fun/bounty/boost-x-daily-20261213-2000)
+[![Reward](https://make.fun/badge/boost-x-daily-20261213-2000/rongjiexie264-debug/boost-x-daily-20261213/reward.svg)](https://make.fun/bounty/boost-x-daily-20261213-2000)
 # Boost X — make.fun bounty entry
 
 ![make.fun bounty](https://make.fun/badge/boost-x-daily-20261213-2000.svg)
